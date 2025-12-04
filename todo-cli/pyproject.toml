@@ -1,0 +1,13 @@
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "A simple todo CLI application"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
